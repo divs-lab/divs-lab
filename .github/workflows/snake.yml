@@ -1,8 +1,6 @@
 name: Generate Contribution Snake
 
 on:
-  schedule:
-    - cron: "0 0 * * *"
   workflow_dispatch:
 
 jobs:
@@ -13,7 +11,7 @@ jobs:
       contents: write
 
     steps:
-      - name: Generate Snake
+      - name: Generate snake
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: divs-lab
@@ -21,9 +19,9 @@ jobs:
             dist/github-snake.svg
             dist/github-snake-dark.svg?palette=github-dark
 
-      - name: Publish Snake
+      - name: Publish snake
         uses: EndBug/add-and-commit@v9
         with:
-          message: "Generate contribution snake"
+          message: "Update contribution snake"
           add: "dist/"
           new_branch: output
