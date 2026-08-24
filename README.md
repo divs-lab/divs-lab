@@ -60,31 +60,17 @@ banking transactions using anomaly detection techniques.
 
 **Tech:** Python • Pandas • Scikit-learn • Isolation Forest • Streamlit • Pytest
 
-🔗 [View Project](https://github.com/YOUR_USERNAME/YOUR_FRAUD_REPO)
+🔗 [View Project](https://github.com/divs-lab/banking-fraud-risk-analytics)
 
 ---
 
-### 📺 StreamSense
+### 📈 Stock Market & Index Analytics Dashboard
 
-A streaming engagement analytics platform designed to understand
-viewer behavior, engagement patterns and retention.
+A financial analytics platform designed to analyze stock and index performance, benchmark returns, portfolio risk, and investment performance using quantitative metrics.
 
-**Tech:** Python • Pandas • KMeans • Streamlit • Data Visualization
+**Tech:** Python • Pandas • NumPy • Streamlit • Financial Analytics • Data Visualization
 
-🔗 [View Project](https://github.com/YOUR_USERNAME/YOUR_STREAMSENSE_REPO)
-
----
-
-### 🛒 MERN E-Commerce Platform
-
-A full-stack e-commerce application with product management,
-authentication and order functionality.
-
-**Tech:** MongoDB • Express.js • React • Node.js
-
-🔗 [View Project](https://github.com/YOUR_USERNAME/YOUR_ECOMMERCE_REPO)
-
----
+🔗 [View Project](https://github.com/divs-lab/stock-market-index-analytics)
 
 ### 🩸 Blood Donation Management Platform
 
@@ -93,7 +79,7 @@ information.
 
 **Tech:** JavaScript • React • Node.js • MongoDB
 
-🔗 [View Project](https://github.com/YOUR_USERNAME/YOUR_BLOOD_REPO)
+🔗 [View Project](https://github.com/divs-lab/Blood-Donation)
 
 ---
 
@@ -134,7 +120,7 @@ information.
 ## 🤝 Connect With Me
 
 <p align="left">
-  <a href="YOUR_LINKEDIN_URL">
+  <a href="https://www.linkedin.com/in/divya-singh-8436bb3a1/">
     LinkedIn
   </a>
   &nbsp; • &nbsp;
@@ -142,7 +128,7 @@ information.
     Portfolio
   </a>
   &nbsp; • &nbsp;
-  <a href="mailto:YOUR_EMAIL">
+  <a href="mailto:divyasingh5028@gmail.com">
     Email
   </a>
 </p>
