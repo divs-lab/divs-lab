@@ -83,30 +83,6 @@ information.
 
 ---
 
-## 📈 GitHub Activity
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=divs-lab&show_icons=true&hide_border=true" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=divs-lab&hide_border=true" />
-</p>
-
-## 🐍 Contribution Snake
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)"
-            srcset="https://raw.githubusercontent.com/divs-lab/divs-lab/output/github-snake-dark.svg">
-
-    <source media="(prefers-color-scheme: light)"
-            srcset="https://raw.githubusercontent.com/divs-lab/divs-lab/output/github-snake.svg">
-
-    <img alt="GitHub contribution snake"
-         src="https://raw.githubusercontent.com/divs-lab/divs-lab/output/github-snake.svg">
-  </picture>
-</p>
-
----
-
 ## 🎯 Currently Working On
 
 - 🔹 Data Structures & Algorithms
