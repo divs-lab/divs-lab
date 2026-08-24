@@ -72,6 +72,8 @@ A financial analytics platform designed to analyze stock and index performance, 
 
 🔗 [View Project](https://github.com/divs-lab/stock-market-index-analytics)
 
+---
+
 ### 🩸 Blood Donation Management Platform
 
 A platform designed to help manage blood donation and inventory
